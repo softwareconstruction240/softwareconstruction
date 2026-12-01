@@ -20,21 +20,22 @@
 
 To understand the value of concurrent programming, it is helpful to examine how a process executes tasks. Imagine a pizza shop that takes orders and prepares pizzas. A shop with only one worker can only take one order at a time and make one pizza at a time.
 
+#### One worker, one customer
+
 ![Single thread](singleThread.gif)
 
-> _1_ - One worker, one customer
 
 This works well if you only have one customer at a time, but you run into trouble if multiple customers want pizzas simultaneously—such as during a lunch hour rush. With only one employee, customers must wait for every previous customer to be served. This leads to unhappy customers and, eventually, a decrease in profit.
 
-![Single thread queued](singleThreadQueue.gif)
+#### One worker, multiple customers
 
-> _2_ - One worker, multiple customers
+![Single thread queued](singleThreadQueue.gif)
 
 We can solve this problem by hiring more workers so we can serve multiple customers at the same time, or **concurrently**. With two workers, we can make pizzas twice as fast. If we add a third worker, we can make pizzas three times as fast.
 
-![Single thread queued](multiThreaded.gif)
+#### Multiple workers, multiple customers
 
-> _3_ - Multiple workers, multiple customers
+![Single thread queued](multiThreaded.gif)
 
 The pattern of concurrently executing tasks is a foundational principle in computer science that enables increased throughput and performance.
 
