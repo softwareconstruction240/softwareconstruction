@@ -590,9 +590,9 @@ Maintaining a single "source of truth" is difficult when data is spread across m
 
 Because network partitions (P) are inevitable in distributed computing, architects must choose between **CP** (Consistency) or **AP** (Availability).
 
-- **Architectural Context:** A **Microservices** architecture often favors **AP**, using **Event-Driven** messaging to achieve _Eventual Consistency_. This means the "Leaderboard Service" might be a few seconds behind the "Game Service," but the system remains available for players. In contrast, a **P2P** blockchain network prioritizes **CP** to ensure that all nodes agree on the ledger state, even if it means the system slows down to reach a consensus.
+**Architectural Context:** A **Microservices** architecture often favors **AP**, using **Event-Driven** messaging to achieve _Eventual Consistency_. This means the "Leaderboard Service" might be a few seconds behind the "Game Service," but the system remains available for players. In contrast, a **P2P** blockchain network prioritizes **CP** to ensure that all nodes agree on the ledger state, even if it means the system slows down to reach a consensus.
 
-### Solutions
+## Distributed Systems Solutions
 
 - **Retries and Timeouts:** Never let a network call wait forever.
 - **Idempotency:** Ensure that performing the same operation multiple times (like submitting a chess move) has the same effect as performing it once.
