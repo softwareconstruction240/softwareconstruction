@@ -587,6 +587,7 @@ Maintaining a single "source of truth" is difficult when data is spread across m
 - **Partition Tolerance (P):** The system continues to operate despite an arbitrary number of messages being dropped or delayed by the network between nodes.
 
 ![capTheorem.png](capTheorem.png)
+![cap.png](cap.png)
 
 Because network partitions (P) are inevitable in distributed computing, architects must choose between **CP** (Consistency) or **AP** (Availability).
 
