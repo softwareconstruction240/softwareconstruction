@@ -172,7 +172,7 @@ In a distributed system, network calls will eventually fail. If "Service A" wait
 
 To prevent this, engineers use a **Circuit Breaker**. Just like an electrical fuse, it monitors for failures. If a service fails repeatedly, the circuit "trips" (opens). Further calls return an immediate error or a cached fallback response without hitting the failing service, giving it time to recover.
 
-![circuitBreaker.png](circuitBreaker.png)
+![circuitBreakerBasic.png](circuitBreakerBasic.png)
 
 ### Service Discovery and Orchestration
 
