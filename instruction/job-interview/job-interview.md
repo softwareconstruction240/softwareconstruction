@@ -37,6 +37,10 @@ We are looking for a Junior Backend Developer to join our core engineering team.
 - Explaining concurrency
 - Explaining why cryptographic hashing and encryption is used when building applications
 
+## Final Instructions
+
+You may not use any external resources during the interview. This includes the course material, internet content, or AI. Using any external resources will result in a failing grade.
+
 ## Assessment Definition
 
 ```json
@@ -48,6 +52,7 @@ We are looking for a Junior Backend Developer to join our core engineering team.
   "difficulty": 1,
   "practiceMode": true,
   "finalMode": true,
-  "learningOutcomes": "- Creating a RESTful service using Javalin\n- Explaining the HTTP protocol\n- Testing with JUnit\n- Abstracting the Database with Data Access Objects (DAOs)\n- Using good software development principles\n- Using basic OOP techniques including Encapsulation, Abstraction, Inheritance, and Polymorphism\n- Explaining concurrency\n- Explaining why cryptographic hashing and encryption is used when building applications"
+  "learningOutcomes": "- Creating a RESTful service using Javalin\n- Explaining the HTTP protocol\n- Testing with JUnit\n- Abstracting the Database with Data Access Objects (DAOs)\n- Using good software development principles\n- Using basic OOP techniques including Encapsulation, Abstraction, Inheritance, and Polymorphism\n- Explaining concurrency\n- Explaining why cryptographic hashing and encryption is used when building applications",
+  "finalInstructions": "You may not use any external resources during the interview. This includes the course material, internet content, or AI. Using any external resources will result in a failing grade."
 }
 ```
