@@ -39,7 +39,7 @@
 | 14 | Tue Dec 1 |  |  | [Concurrency](../instruction/concurrency/concurrency.md) | [Concurrency](https://docs.google.com/presentation/d/1OcH2XYen-U0f1sBAxaaCswwzp_OergGhq7b9mopszRM) |
 |  | Thu Dec 3 |  |  | [Distributed Application Architectures](../instruction/distributed-application-architectures/distributed-application-architectures.md) | [Architecture](https://docs.google.com/presentation/d/1L9s6uWEMfni36G9vsTYskeADvXdXyJ7MLF05x-3xZqQ/edit?usp=sharing) |
 |  | Fri Dec 4, 2026 |  | [☑ Phase 6: Chess Gameplay](../chess/6-gameplay/gameplay.md) |  |  |
-| 15 | Tue Dec 8 |  |  | [Wrap Up](../instruction/wrap-up/wrap-up.md)</br>[Final - Job Interview](../instruction/job-interview/job-interview.md) |  |
+| 15 | Tue Dec 8 |  |  | [Wrap Up](../instruction/wrap-up/wrap-up.md)</br>[Final - Job Interview](../instruction/job-interview/job-interview.md) | [Wrap-up](https://docs.google.com/presentation/d/1h8wUiO1gdX9zra0VHHuZIWcxAnhePMpTJ7J-fmiu0zE/edit?usp=sharing) |
 |  | Thu Dec 10 |  | _Dec 11-17_ - Final</br>[Final - Job Interview](../instruction/job-interview/job-interview.md) | **NO CLASS** |  |
 
 ## Special days
