@@ -1,4 +1,4 @@
-# Wrap Up
+# Wrap-Up
 
 As we reach the conclusion of our journey through the principles of software engineering and architecture, it is important to take a moment to reflect on the distance we have traveled. We began this course by moving beyond the simple act of writing code to explore the broader, more complex world of engineering robust, scalable, and maintainable systems. Software engineering is not merely about solving a logic puzzle; it is about managing complexity, ensuring reliability, and creating value for users over a long period.
 
