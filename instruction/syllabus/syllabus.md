@@ -129,7 +129,7 @@ In addition to getting your code to "work", a significant part of your project g
 
 All deliverables must be your own work. You are encouraged to study with other students, discuss concepts, ideas, and general approaches. However, you **may not share, copy, or submit someone else's solution** as your deliverable or provide your solution to other students.
 
-You may use AI at the **Reference** level as defined by the Computer Science Department Policy on AI. The reference level allows you to use AI as a tutor only. You may ask for help understanding concepts, practice implementation, or ask for explanations. You may **not** ask AI to generate or rewrite code. The goal is for you to use AI to learn concepts, not to replace fundamental programming skills.
+You may use AI at the **Reference** level as defined by the [Computer Science Department Policy on AI](https://cs.byu.edu/department/ai-policy/). The reference level allows you to use AI as a tutor only. You may ask for help understanding concepts, practice implementation, or ask for explanations. You may **not** ask AI to generate or rewrite code. The goal is for you to use AI to learn concepts, not to replace fundamental programming skills.
 
 In order to demonstrate original authorship, you must:
 
@@ -142,7 +142,7 @@ In order to demonstrate original authorship, you must:
 
 **Level**: `Reference`
 
-**Intent**: Use AI as a learning aid, not a production tool.  Continue to develop mental models of how code works and skills need to write and test code.  
+**Intent**: Use AI as a learning aid, not a production tool.  Continue to develop mental models of how code works and skills needed to write and test code.  
 
 **Allowed**
 - Concept explanations
