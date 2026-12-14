@@ -2,7 +2,7 @@
 
 ![jobInterview.jpg](jobInterview.jpg)
 
-The final exam places you in an AI generated simulation where you chat with a prospective employer.
+The Job Interview Exam places you in an AI generated simulation where you chat with a prospective employer.
 
 The simulation covers **all topics** addressed throughout the course. This includes the concepts used to build the Chess application and enrichment topics such as:
 
