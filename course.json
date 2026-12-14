@@ -899,8 +899,9 @@
           "state": "published"
         },
         {
-          "title": "Final - Job Interview",
+          "title": "Job Interview",
           "type": "interview",
+          "points": 100,
           "path": "instruction/job-interview/job-interview.md",
           "id": "2075d10f-6f6b-47d5-8d25-0c1f3765bc2b",
           "state": "published",
