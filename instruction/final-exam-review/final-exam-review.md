@@ -1,8 +1,8 @@
-# Final Exam Review
+# Job Interview Preperation
 
 The final exam places you in a generated scenario where you interview with a prospective employer.
 
-The simulation covers all topics addressed throughout the course. This includes the concepts used to build the Chess application and enrichment topics such as:
+The simulation covers **all topics** addressed throughout the course. This includes the concepts used to build the Chess application and enrichment topics such as:
 
 - [Computer Security](../computer-security/computer-security.md)
 - [Concurrency](../concurrency/concurrency.md)
