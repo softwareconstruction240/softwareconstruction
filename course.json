@@ -1,6 +1,10 @@
 {
   "title": "CS 240 Advanced Software Construction",
   "links": {},
+  "externalRefs": {
+    "canvasCourseId": "37168",
+    "canvasScheduleFileId": "3431b5e4-3b80-4117-926e-a1c96f5d41d9"
+  },
   "schedule": {
     "id": "1f3c824b-fd26-497f-9a0f-f2aa40adef88",
     "files": [
