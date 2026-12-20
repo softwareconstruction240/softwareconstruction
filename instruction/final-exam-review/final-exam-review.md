@@ -1,4 +1,4 @@
-# Job Interview Preperation
+# Job Interview Preparation
 
 ![jobInterview.jpg](jobInterview.jpg)
 
