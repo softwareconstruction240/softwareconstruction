@@ -1,4 +1,4 @@
-# **BYU** Advanced Software Construction `cs240`
+# BYU CS 240 – Advanced Software Construction
 
 ![cover](softwareconstructioncover.jpg)
 
