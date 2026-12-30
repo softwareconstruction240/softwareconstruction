@@ -64,15 +64,6 @@
           "description": ""
         },
         {
-          "title": "240 Readiness",
-          "type": "interview",
-          "points": 100,
-          "path": "instruction/240-readiness/240-readiness.md",
-          "id": "017db324-c8e3-4a20-bba4-a26d455918fb",
-          "state": "published",
-          "description": ""
-        },
-        {
           "title": "Inspiration",
           "type": "embedded",
           "path": "https://class.cs260.click/#/l",
