@@ -8,7 +8,7 @@ Advanced software construction (CS240) helps you become responsible software eng
 
 - [Syllabus](instruction/syllabus/syllabus.md) - Course policies
 - [Chess](chess/chess.md) - Instructions for building your application
-- [Pet Shop](petshop/petshop.md) - Demonstration application
+- [Pet Shop](instruction/petshop/petshop.md) - Demonstration application
 
 ## Outcomes
 
@@ -17,7 +17,6 @@ Advanced software construction (CS240) helps you become responsible software eng
 - **Design** software systems using object-oriented principles and clear interfaces that support reliability and maintainability, motivated by care for future users, collaborators, and the evolution of the system over time.
 - **Build** distributed applications that faithfully translate design intent into readable, testable implementations, showing diligence and integrity in the quality of code produced.
 - **Test** software systems systematically to validate behavior and uncover failure modes, valuing evidence, honesty, and accountability as foundations of trustworthy software.
-
 
 ```masteryls
 {"id":"624dbbb7-bbc1-4061-9c51-080623358b39", "title":"Your current outcomes experience", "type":"likert", "showResults":"editor" }

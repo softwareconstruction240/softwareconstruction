@@ -259,7 +259,7 @@ If a `UserGameCommand` is invalid (e.g. invalid authToken or gameID doesn’t ex
 - [WebSocket](../../instruction/websocket/websocket.md): Making WebSocket client and server requests.
 - [Debugging](../../instruction/debugging/debugging.md): Debugging multiple applications that communication over the network is a critical software engineering skill that you will need to master to complete this phase. Make sure you review the topics on how to debug both [multiple applications](../../instruction/debugging/debugging.md#executing-multiple-processes) and also how to debug multiple concurrent instances of the [same application](../../instruction/debugging/debugging.md#executing-the-same-process-multiple-times).
 - [Open-Closed Principle](../../instruction/design-principles/design-principles.md#open-closed-principle): Opening WebSocket Communicator to extension of behavior.
-- [Pet Shop](../../petshop/petshop.md): Observer pattern implementation for WebSocket notifications.
+- [Pet Shop](../../instruction/petshop/petshop.md): Observer pattern implementation for WebSocket notifications.
 
 ## ☑ Deliverable
 

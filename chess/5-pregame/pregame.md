@@ -28,8 +28,8 @@ Complete the [Getting Started](getting-started.md) instructions before working o
 
 In Phase 5, your client transitions between two primary interactive states: **Prelogin** and **Postlogin**. While you will render a **Gameplay UI** (the board), the user technically remains in the Postlogin state for command input.
 
-
 #### User State Transitions
+
 ```mermaid
 %%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
 flowchart TD
@@ -40,7 +40,6 @@ flowchart TD
     Board --> Post
     Pre -- Quit --> End((Exit))
 ```
-
 
 ### Prelogin UI
 
@@ -61,14 +60,14 @@ When the user first opens the Chess client, they can execute any of the Prelogin
 
 After a user has registered or logged in, they can execute any of the Postlogin commands.
 
-| Command          | Description                                                                                                                                                                                                                                                     |
-| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Help**         | Displays text informing the user of available actions.                                                                                                                                                                                                          |
-| **Logout**       | Logs out the user via the server API and transitions the client back to the Prelogin UI.                                                                                                                                                                        |
-| **Create Game**  | Prompts the user for a game name and calls the server create API. This creates the game on the server but does not automatically join the user to it.                                                                                                           |
-| **List Games**   | Lists all existing games on the server. Calls the server list API and displays the games in a numbered list, including the game name and current players (excluding observers). The list numbering must start at 1 and be independent of the internal game IDs. |
-| **Play Game**    | Allows the user to join a game by specifying the list number and their desired color. The client must map this list number back to the correct internal game ID. The board is rendered from the requested color's perspective. No requests for playing the game are made to the server. That will happen in Phase 6. The user remains in the Post Login state.                                                                    |
-| **Observe Game** | Allows the user to specify a game to observe using the list number. The client must map this list number back to the correct internal game ID. The board is rendered from WHITE's perspective. No requests for playing the game are made to the server. That will happen in Phase 6. The user remains in the Post Login state.                                                                              |
+| Command          | Description                                                                                                                                                                                                                                                                                                                                                    |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Help**         | Displays text informing the user of available actions.                                                                                                                                                                                                                                                                                                         |
+| **Logout**       | Logs out the user via the server API and transitions the client back to the Prelogin UI.                                                                                                                                                                                                                                                                       |
+| **Create Game**  | Prompts the user for a game name and calls the server create API. This creates the game on the server but does not automatically join the user to it.                                                                                                                                                                                                          |
+| **List Games**   | Lists all existing games on the server. Calls the server list API and displays the games in a numbered list, including the game name and current players (excluding observers). The list numbering must start at 1 and be independent of the internal game IDs.                                                                                                |
+| **Play Game**    | Allows the user to join a game by specifying the list number and their desired color. The client must map this list number back to the correct internal game ID. The board is rendered from the requested color's perspective. No requests for playing the game are made to the server. That will happen in Phase 6. The user remains in the Post Login state. |
+| **Observe Game** | Allows the user to specify a game to observe using the list number. The client must map this list number back to the correct internal game ID. The board is rendered from WHITE's perspective. No requests for playing the game are made to the server. That will happen in Phase 6. The user remains in the Post Login state.                                 |
 
 #### Example Postlogin UI
 
@@ -119,7 +118,7 @@ Test these scenarios thoroughly. If the program crashes or provides unhelpful ou
 - [Console UI](../../instruction/console-ui/console-ui.md): Reading keyboard input and formatting terminal output.
 - [Web API](../../instruction/web-api/web-api.md#web-client): Making HTTP client requests.
 - [Single Responsibility Principle](../../instruction/design-principles/design-principles.md#single-responsibility-principle): Organizing client logic into manageable units.
-- [Pet Shop](../../petshop/petshop.md): An example REPL implementation.
+- [Pet Shop](../../instruction/petshop/petshop.md): An example REPL implementation.
 
 ### Tips for Using Unicode Chess Characters
 
@@ -224,13 +223,13 @@ Review the [Phase 5 Passoff Common Problems](../../instruction/chess-tips/chess-
 > [!NOTE]
 > You can receive 4 points of extra credit by achieving 100% on the autograder and completing your in-person pass-off before the final due date.
 
-| Category       | Criteria                                                                                                                                                                                          |       Points |
-| :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -----------: |
-| GitHub History | At least 12 GitHub commits spread evenly over the assignment period demonstrating proof of work.                                                                                                  | Prerequisite |
-| Functionality  | Program supports all required UI and server interaction functionality.                                                                                                                            |          100 |
-| Code Quality   | Adherence to the [Code Quality Rubric](../../instruction/code-quality-rubric/code-quality-rubric.md).                                                                                             |           30 |
+| Category       | Criteria                                                                                                                                                                                                                   |       Points |
+| :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -----------: |
+| GitHub History | At least 12 GitHub commits spread evenly over the assignment period demonstrating proof of work.                                                                                                                           | Prerequisite |
+| Functionality  | Program supports all required UI and server interaction functionality.                                                                                                                                                     |          100 |
+| Code Quality   | Adherence to the [Code Quality Rubric](../../instruction/code-quality-rubric/code-quality-rubric.md).                                                                                                                      |           30 |
 | Unit Tests     | All test cases pass<br/>Line coverage on `ServerFacade` class is at least 80%<br/>Every test case includes assertions the properly validation the code being tested.<br/>1.25 points of extra credit for 90% line coverage |           25 |
-|                | **Total**                                                                                                                                                                                         |      **155** |
+|                | **Total**                                                                                                                                                                                                                  |      **155** |
 
 ## Outcome Reflections
 
